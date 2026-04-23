@@ -1,0 +1,59 @@
+/* body:has(.mode input:checked) {
+  background-color: red;
+} */
+
+:root:has(.mode input:checked) {
+  --color-default: #fff;
+
+  /* Color HSL */
+  --primary-hue: 35;
+  --primary-saturation: 72%;
+  --primary-lightness: 44%;
+
+  --color-secondary: #fff;
+  --color-tertiary: #9f9f9f;
+
+  --light-hue: 0;
+  --light-saturation: 0%;
+  --light-lightness: 9%;
+
+  --color-light-grey: #252525;
+}
+
+body:has(.mode input:checked) {
+  background-color: #202020;
+}
+
+/* body:has(.mode input:checked) .card picture::before {
+  background-image: ;
+} */
+
+body:not(:has(:target)):has(.mode input:checked).home-link,
+body:has(.home:target):has(.mode input:checked).home-link,
+body:has(.home:target):has(.mode input:checked).chefs-link,
+body:has(.home:target):has(.mode input:checked).gallery-link,
+body:has(.home:target):has(.mode input:checked).contact-link {
+  color: #fff;
+}
+
+/* body:not(:has(:target)) .home-link::before, */
+/*  */
+
+body:has(.home:target):has(.mode input:checked).home-link::before,
+body:has(.home:target):has(.mode input:checked).chefs-link::before,
+body:has(.home:target):has(.mode input:checked).gallery-link::before,
+body:has(.home:target):has(.mode input:checked).contact-link::before {
+  width: 100%;
+}
+
+body:has(.mode input:checked) nav ul li a:hover {
+  color: #fff;
+}
+
+body:has(.mode input:checked) .mode .light {
+  display: none;
+}
+
+body:has(.mode input:checked) .mode .dark {
+  display: block;
+}
